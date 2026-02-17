@@ -1,0 +1,26 @@
+
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+#titulo-principal {
+    color: rgb(3, 3, 255);
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.parrafo {
+    color: #ffffff;
+    font-size: 16px;
+}
+img {
+    display: block;
+    margin: 20px auto;
+    padding: 5px;
+}
+form {
+    padding: 15px;
+    margin-top: 20px;
+    background-color: rgb(150, 142, 142);
+}
